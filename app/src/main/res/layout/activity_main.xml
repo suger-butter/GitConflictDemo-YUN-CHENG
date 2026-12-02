@@ -10,11 +10,11 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="@string/confirm"
-        android:backgroundTint="#607D8B" />
+        android:backgroundTint="#4CAF50" />
     <Button
         android:id="@+id/cancelButton"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="@string/cancel"
-        android:backgroundTint="#607D8B" />
+        android:backgroundTint="#4CAF50" />
 </LinearLayout>
